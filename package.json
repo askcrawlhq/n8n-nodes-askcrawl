@@ -3,6 +3,9 @@
 	"version": "0.1.0",
 	"description": "n8n node for AskCrawl: collect real answers and sources from ChatGPT, Perplexity, Gemini, Google AI Overviews and other AI platforms, with repeated samples, visibility reports and competitor share.",
 	"license": "MIT",
+	"publishConfig": {
+		"access": "public"
+	},
 	"homepage": "https://github.com/askcrawlhq/n8n-nodes-askcrawl#readme",
 	"keywords": [
 		"n8n-community-node-package",
