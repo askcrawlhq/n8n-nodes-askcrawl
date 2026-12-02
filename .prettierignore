@@ -1,0 +1,4 @@
+# Generated from the AskCrawl catalog; regenerated, not hand-formatted.
+nodes/AskCrawl/catalog.ts
+dist
+package-lock.json
