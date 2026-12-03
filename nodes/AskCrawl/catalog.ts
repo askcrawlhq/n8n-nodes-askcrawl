@@ -103,14 +103,6 @@ export const ENGINES = [
 		fast: false
 	},
 	{
-		id: 'amazon.assistant',
-		name: 'Amazon Rufus / Alexa for Shopping',
-		owner: 'Amazon',
-		price: '0.0113',
-		typicalTime: 'About 14 s',
-		fast: true
-	},
-	{
 		id: 'deepseek.api',
 		name: 'DeepSeek',
 		owner: '深度求索',
