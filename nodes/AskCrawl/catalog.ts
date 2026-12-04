@@ -103,6 +103,14 @@ export const ENGINES = [
 		fast: false
 	},
 	{
+		id: 'amazon.assistant',
+		name: 'Amazon Rufus / Alexa for Shopping',
+		owner: 'Amazon',
+		price: '0.0113',
+		typicalTime: '11–32 s',
+		fast: true
+	},
+	{
 		id: 'deepseek.api',
 		name: 'DeepSeek',
 		owner: '深度求索',
@@ -116,6 +124,14 @@ export const ENGINES = [
 		owner: '字节跳动',
 		price: '0.0191',
 		typicalTime: '2–10 min',
+		fast: false
+	},
+	{
+		id: 'doubao.web_signed_out',
+		name: 'Doubao Web (signed out)',
+		owner: '字节跳动',
+		price: '0.00625',
+		typicalTime: '1.5–4 min',
 		fast: false
 	},
 	{

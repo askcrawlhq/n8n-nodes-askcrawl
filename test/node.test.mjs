@@ -57,9 +57,10 @@ test('only open platforms are listed, and every data endpoint', () => {
 	const { properties, usableAsTool } = new AskCrawl().description;
 	assert.equal(usableAsTool, true);
 	const engines = properties.find((each) => each.name === 'engines').options.map((each) => each.value);
-	assert.equal(engines.length, 32);
+	assert.equal(engines.length, 33);
 	for (const paused of ['zhihu.zhida', 'grok.web', 'weibo.ai_search', 'wechat.ai_search']) assert.ok(!engines.includes(paused), paused);
 	assert.ok(engines.includes('chatgpt.web') && engines.includes('google.ai_overview'));
+	assert.ok(engines.includes('amazon.assistant') && engines.includes('doubao.web_signed_out'));
 	assert.equal(properties.find((each) => each.name === 'endpoint').options.length, 24);
 });
 
